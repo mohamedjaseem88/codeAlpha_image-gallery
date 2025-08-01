@@ -1,0 +1,91 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f9f9f9;
+  padding: 0;
+  margin: 0;
+}
+
+.navbar {
+  background-color: #333;
+  padding: 10px 0;
+  text-align: center;
+}
+
+.navbar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.navbar li {
+  color: white;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: background 1s;
+}
+
+.navbar li:hover, .navbar li.active {
+  background-color: #d30a0a;
+  border-radius: 5px;
+}
+
+.gallery-title {
+  text-align: center;
+  padding: 20px;
+  font-size: 2rem;
+  color: #f8f7f7;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 10px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.image {
+  display: none;
+}
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(228, 219, 219, 0.4);
+  z-index: -1;
+}
+.navbar li.active,
+.navbar li:hover {
+  background-color: #00ffff;
+  color: #000;
+  box-shadow: 0 0 10px #dc1f06, 0 0 20px #00ffff;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #0be3e3;
+}
+.gallery-title {
+  color: #00ffff;
+  text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff;
+}
+
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+}

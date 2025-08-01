@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Image gallery</title>
+  <link rel="stylesheet" href="jas.css" />
+  <link rel="icon" href="download.png">
+</head>
+<body>
+
+  <nav class="navbar">
+    <ul>
+      <li class="active" data-filter="all">All Photos</li>
+      <li data-filter="car">Cars</li>
+      <li data-filter="bike">Bikes</li>
+      <li data-filter="phone">f1 Cars</li>
+    </ul>
+  </nav>
+
+  <h1 class="gallery-title">Advanced Filterable Image Gallery</h1>
+
+  <div class="gallery" id="gallery">
+    <!--sports Cars -->
+    <img src="car3.jpg" alt="sports Car" class="image car">
+    <img src="car2.jpg" alt="sports car" class="image car">
+    <img src="car1.jpg" alt="sports car" class="image car">
+    <!-- sports Bikes -->
+    <img src="bike1.jpg" alt="Bike" class="image bike">
+    <img src="bike2.jpg" alt="Bike" class="image bike">
+    <img src="bike3.jpg" alt="Bike" class="image bike">
+    <!-- f1 cars -->
+    <img src="f2.jpg" alt="f1 cars" class="image phone">
+    <img src="f3.jpg" alt="f1 cars" class="image phone">
+
+  </div>
+
+  <script src="scrpt.js"></script>
+</body>
+</html>
